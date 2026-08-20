@@ -1,0 +1,9 @@
+Student_ID,Name,Department,Marks,Attendance,Year,Result
+101,Ravi,CSE,85,92,3,Pass
+102,Kiran,CSE,72,78,3,Pass
+103,Anil,ECE,45,65,3,Fail
+104,Sita,CSE,91,95,3,Pass
+105,Rahul,ECE,78,84,3,Pass
+...
+1099,Student999,IT,81,90,3,Pass
+1100,Student1000,AIML,76,86,3,Pass

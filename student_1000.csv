@@ -1,0 +1,1001 @@
+Student_ID,Name,Department,Marks,Attendance,Year,Result,Gender,Eligible,Places,Company,Placed,Package(LAP),Placement_Year
+101,Varun Reddy,CSE,70,75,3,Pass,Male,Yes,Placed,Infosys,Yes,9.09,2026
+102,Harsha Reddy,MECH,39,61,3,Fail,Male,No,Not Placed,Not Placed,No,0.0,N/A
+103,Arjun Sharma,CSE,60,94,3,Pass,Female,Yes,Placed,Deloitte,Yes,5.5,2026
+104,Ravi Rao,MECH,78,77,3,Pass,Male,Yes,Placed,Oracle,Yes,6.03,2026
+105,Anil Varma,ECE,80,82,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+106,Deepika Singh,ECE,83,65,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+107,Varun Das,EEE,59,64,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+108,Anusha Sharma,DS,45,74,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+109,Nikhil Patel,CIVIL,81,70,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+110,Swathi Sharma,DS,44,98,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+111,Harsha Sharma,IT,94,84,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+112,Varun Gupta,AIML,76,63,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+113,Kiran Naidu,MECH,69,64,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+114,Lakshmi Naidu,AIML,98,85,3,Pass,Female,Yes,Placed,Wipro,Yes,5.22,2026
+115,Harsha Gupta,DS,89,97,3,Pass,Female,Yes,Placed,Wipro,Yes,7.59,2026
+116,Anil Kumar,ECE,54,100,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+117,Anusha Varma,ECE,84,84,3,Pass,Female,Yes,Placed,IBM,Yes,10.75,2026
+118,Ravi Reddy,DS,78,67,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+119,Keerthi Rao,CIVIL,35,76,3,Fail,Male,No,Not Placed,Not Placed,No,0.0,N/A
+120,Manoj Reddy,DS,99,98,3,Pass,Male,Yes,Placed,Oracle,Yes,4.45,2026
+121,Suresh Gupta,CSE,76,91,3,Pass,Male,Yes,Placed,Capgemini,Yes,10.91,2026
+122,Pooja Sharma,CSE,65,96,3,Pass,Male,Yes,Placed,Tech Mahindra,Yes,10.34,2026
+123,Suresh Gupta,IT,51,90,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+124,Vijay Gupta,MECH,62,94,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+125,Nikhil Naidu,CIVIL,92,67,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+126,Sneha Reddy,EEE,37,97,3,Fail,Male,No,Not Placed,Not Placed,No,0.0,N/A
+127,Lakshmi Sharma,CSE,44,100,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+128,Sneha Reddy,CSE,77,64,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+129,Vijay Singh,AIML,51,96,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+130,Sneha Singh,MECH,59,66,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+131,Anusha Varma,EEE,89,86,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+132,Kiran Reddy,CSE,86,81,3,Pass,Male,Yes,Placed,Accenture,Yes,7.83,2026
+133,Rahul Varma,IT,70,89,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+134,Anil Singh,ECE,41,94,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+135,Anil Sharma,IT,87,91,3,Pass,Female,Yes,Placed,HCL,Yes,11.12,2026
+136,Priya Varma,CSE,84,76,3,Pass,Female,Yes,Placed,Microsoft,Yes,11.62,2026
+137,Harsha Singh,IT,59,78,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+138,Kiran Das,CSE,75,63,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+139,Lakshmi Singh,IT,42,92,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+140,Priya Reddy,ECE,65,85,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+141,Lakshmi Sharma,CSE,45,86,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+142,Vijay Sharma,EEE,65,76,3,Pass,Female,Yes,Placed,Amazon,Yes,5.7,2026
+143,Sai Reddy,CSE,93,99,3,Pass,Male,Yes,Placed,Accenture,Yes,7.55,2026
+144,Rahul Naidu,ECE,66,83,3,Pass,Female,Yes,Placed,Google,Yes,7.89,2026
+145,Pooja Das,CSE,73,66,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+146,Vijay Reddy,ECE,54,77,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+147,Teja Sharma,EEE,61,100,3,Pass,Female,Yes,Placed,Cognizant,Yes,11.15,2026
+148,Kiran Reddy,MECH,70,62,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+149,Sai Rao,DS,55,88,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+150,Harsha Kumar,ECE,44,69,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+151,Swathi Das,IT,90,68,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+152,Pooja Naidu,CSE,80,73,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+153,Anusha Reddy,EEE,87,99,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+154,Sneha Rao,IT,87,61,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+155,Deepika Naidu,MECH,66,77,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+156,Sita Varma,CSE,95,74,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+157,Rohit Naidu,DS,64,74,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+158,Anusha Sharma,MECH,77,77,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+159,Vijay Naidu,MECH,77,61,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+160,Vijay Rao,DS,39,66,3,Fail,Female,No,Not Placed,Not Placed,No,0.0,N/A
+161,Swathi Naidu,MECH,100,67,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+162,Lakshmi Sharma,DS,40,87,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+163,Manoj Gupta,AIML,81,87,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+164,Sai Das,EEE,50,79,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+165,Anusha Varma,EEE,86,78,3,Pass,Male,Yes,Placed,Amazon,Yes,11.46,2026
+166,Anusha Rao,DS,86,95,3,Pass,Male,Yes,Placed,Accenture,Yes,6.87,2026
+167,Lakshmi Das,EEE,94,88,3,Pass,Female,Yes,Placed,IBM,Yes,7.26,2026
+168,Deepika Rao,ECE,71,92,3,Pass,Female,Yes,Placed,Oracle,Yes,5.11,2026
+169,Pooja Sharma,AIML,53,61,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+170,Sneha Singh,ECE,93,86,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+171,Nikhil Singh,MECH,66,69,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+172,Suresh Reddy,MECH,63,71,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+173,Kiran Gupta,AIML,50,89,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+174,Rohit Gupta,EEE,91,99,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+175,Harsha Singh,IT,95,88,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+176,Varun Patel,CIVIL,65,77,3,Pass,Female,Yes,Placed,Cognizant,Yes,5.11,2026
+177,Sai Naidu,ECE,52,69,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+178,Nikhil Rao,AIML,43,86,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+179,Sai Gupta,CIVIL,88,63,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+180,Keerthi Varma,CSE,83,90,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+181,Pooja Varma,MECH,63,91,3,Pass,Male,Yes,Placed,Tech Mahindra,Yes,3.26,2026
+182,Sai Varma,IT,94,68,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+183,Nikhil Das,CSE,45,87,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+184,Rohit Rao,CSE,68,84,3,Pass,Female,Yes,Placed,Capgemini,Yes,6.04,2026
+185,Nikhil Patel,MECH,67,65,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+186,Ravi Gupta,CSE,79,74,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+187,Suresh Kumar,CSE,66,72,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+188,Teja Rao,AIML,51,90,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+189,Lakshmi Sharma,CIVIL,67,83,3,Pass,Male,Yes,Placed,Microsoft,Yes,9.47,2026
+190,Suresh Rao,DS,48,97,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+191,Pooja Das,MECH,85,72,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+192,Lakshmi Sharma,ECE,73,98,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+193,Lakshmi Kumar,EEE,89,83,3,Pass,Male,Yes,Placed,Capgemini,Yes,3.11,2026
+194,Keerthi Singh,ECE,90,83,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+195,Keerthi Rao,DS,96,89,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+196,Lakshmi Patel,EEE,66,65,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+197,Rohit Sharma,CIVIL,83,81,3,Pass,Male,Yes,Placed,Capgemini,Yes,4.64,2026
+198,Arjun Naidu,DS,78,77,3,Pass,Female,Yes,Placed,IBM,Yes,11.53,2026
+199,Anil Sharma,MECH,97,95,3,Pass,Male,Yes,Placed,Amazon,Yes,9.41,2026
+200,Rohit Kumar,ECE,72,74,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+201,Praveen Sharma,DS,82,90,3,Pass,Female,Yes,Placed,Microsoft,Yes,7.95,2026
+202,Swathi Singh,DS,74,76,3,Pass,Male,Yes,Placed,Accenture,Yes,5.84,2026
+203,Deepika Gupta,IT,59,73,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+204,Vijay Das,DS,47,72,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+205,Sneha Naidu,IT,73,60,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+206,Vijay Kumar,CSE,72,68,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+207,Sita Kumar,DS,95,90,3,Pass,Female,Yes,Placed,TCS,Yes,5.27,2026
+208,Divya Reddy,ECE,86,91,3,Pass,Male,Yes,Placed,Amazon,Yes,3.48,2026
+209,Rahul Das,DS,45,75,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+210,Harsha Varma,AIML,83,88,3,Pass,Female,Yes,Placed,Deloitte,Yes,11.91,2026
+211,Pooja Das,CSE,47,73,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+212,Vijay Reddy,IT,65,71,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+213,Priya Kumar,MECH,92,98,3,Pass,Female,Yes,Placed,Accenture,Yes,5.59,2026
+214,Pooja Singh,ECE,64,76,3,Pass,Male,Yes,Placed,IBM,Yes,5.02,2026
+215,Rahul Patel,IT,44,63,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+216,Pooja Das,DS,91,67,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+217,Praveen Patel,MECH,69,92,3,Pass,Female,Yes,Placed,Deloitte,Yes,3.36,2026
+218,Keerthi Naidu,DS,38,65,3,Fail,Male,No,Not Placed,Not Placed,No,0.0,N/A
+219,Anusha Das,CSE,69,96,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+220,Priya Singh,CIVIL,70,71,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+221,Varun Singh,ECE,95,82,3,Pass,Female,Yes,Placed,Amazon,Yes,3.94,2026
+222,Priya Naidu,MECH,98,78,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+223,Harsha Kumar,CIVIL,46,80,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+224,Sai Reddy,MECH,100,60,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+225,Keerthi Kumar,AIML,81,99,3,Pass,Female,Yes,Placed,Oracle,Yes,3.46,2026
+226,Vijay Gupta,IT,71,88,3,Pass,Female,Yes,Placed,Amazon,Yes,8.48,2026
+227,Sneha Rao,DS,36,95,3,Fail,Female,No,Not Placed,Not Placed,No,0.0,N/A
+228,Anil Sharma,ECE,94,67,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+229,Divya Patel,DS,88,90,3,Pass,Female,Yes,Placed,IBM,Yes,4.3,2026
+230,Arjun Das,IT,43,77,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+231,Sai Gupta,DS,35,78,3,Fail,Female,No,Not Placed,Not Placed,No,0.0,N/A
+232,Lakshmi Das,CIVIL,54,88,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+233,Swathi Naidu,MECH,93,80,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+234,Sneha Das,MECH,64,86,3,Pass,Male,Yes,Placed,Tech Mahindra,Yes,9.35,2026
+235,Nikhil Varma,IT,98,62,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+236,Manoj Das,EEE,47,88,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+237,Manoj Singh,CSE,53,86,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+238,Anil Singh,DS,78,99,3,Pass,Female,Yes,Placed,Google,Yes,5.96,2026
+239,Anusha Gupta,MECH,75,100,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+240,Kiran Das,ECE,65,100,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+241,Deepika Reddy,MECH,47,100,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+242,Rohit Rao,DS,38,62,3,Fail,Female,No,Not Placed,Not Placed,No,0.0,N/A
+243,Kiran Patel,EEE,82,87,3,Pass,Male,Yes,Placed,HCL,Yes,8.09,2026
+244,Priya Rao,IT,45,99,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+245,Teja Sharma,CIVIL,53,74,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+246,Varun Patel,CIVIL,67,60,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+247,Pooja Gupta,IT,44,88,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+248,Lakshmi Patel,MECH,67,89,3,Pass,Female,Yes,Placed,HCL,Yes,10.68,2026
+249,Sita Sharma,MECH,80,96,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+250,Pooja Kumar,MECH,70,60,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+251,Teja Singh,DS,64,98,3,Pass,Female,Yes,Placed,Accenture,Yes,8.59,2026
+252,Anusha Rao,ECE,40,79,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+253,Kiran Das,EEE,51,65,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+254,Sai Varma,IT,60,68,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+255,Manoj Gupta,DS,56,76,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+256,Pooja Naidu,ECE,94,64,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+257,Suresh Sharma,MECH,81,65,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+258,Ravi Patel,ECE,93,83,3,Pass,Female,Yes,Placed,Google,Yes,8.75,2026
+259,Swathi Reddy,AIML,95,61,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+260,Teja Sharma,ECE,94,79,3,Pass,Female,Yes,Placed,TCS,Yes,11.52,2026
+261,Pooja Singh,ECE,47,75,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+262,Nikhil Singh,EEE,88,97,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+263,Varun Reddy,CIVIL,87,77,3,Pass,Male,Yes,Placed,Accenture,Yes,6.99,2026
+264,Sneha Naidu,ECE,82,94,3,Pass,Female,Yes,Placed,Cognizant,Yes,4.71,2026
+265,Sita Singh,ECE,62,100,3,Pass,Male,Yes,Placed,Capgemini,Yes,5.19,2026
+266,Rahul Das,AIML,43,95,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+267,Lakshmi Sharma,AIML,77,69,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+268,Vijay Rao,IT,67,71,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+269,Anusha Kumar,IT,36,82,3,Fail,Male,No,Not Placed,Not Placed,No,0.0,N/A
+270,Lakshmi Naidu,CSE,57,76,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+271,Rahul Varma,ECE,43,90,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+272,Suresh Naidu,ECE,92,92,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+273,Kiran Gupta,DS,93,61,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+274,Divya Varma,MECH,48,91,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+275,Anil Reddy,EEE,53,64,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+276,Vijay Das,EEE,83,98,3,Pass,Female,Yes,Placed,Deloitte,Yes,6.87,2026
+277,Praveen Reddy,AIML,90,88,3,Pass,Male,Yes,Placed,Google,Yes,7.08,2026
+278,Keerthi Reddy,EEE,89,80,3,Pass,Female,Yes,Placed,Wipro,Yes,9.18,2026
+279,Divya Reddy,ECE,45,65,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+280,Sita Naidu,IT,42,97,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+281,Anusha Reddy,MECH,80,87,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+282,Teja Patel,EEE,48,96,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+283,Rahul Singh,AIML,48,82,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+284,Sita Patel,AIML,89,95,3,Pass,Male,Yes,Placed,Amazon,Yes,10.47,2026
+285,Vijay Kumar,IT,69,79,3,Pass,Female,Yes,Placed,Wipro,Yes,10.83,2026
+286,Lakshmi Varma,ECE,53,100,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+287,Anil Gupta,AIML,83,86,3,Pass,Female,Yes,Placed,Capgemini,Yes,5.8,2026
+288,Sai Das,ECE,41,69,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+289,Suresh Das,CSE,45,77,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+290,Anusha Varma,CIVIL,91,86,3,Pass,Female,Yes,Placed,IBM,Yes,4.02,2026
+291,Keerthi Reddy,DS,97,93,3,Pass,Female,Yes,Placed,HCL,Yes,11.86,2026
+292,Kiran Kumar,AIML,73,73,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+293,Suresh Patel,DS,76,67,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+294,Divya Varma,IT,51,84,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+295,Manoj Gupta,EEE,44,85,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+296,Keerthi Kumar,CIVIL,44,80,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+297,Lakshmi Varma,MECH,72,67,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+298,Ravi Naidu,IT,93,83,3,Pass,Male,Yes,Placed,Infosys,Yes,5.19,2026
+299,Lakshmi Varma,ECE,85,79,3,Pass,Female,Yes,Placed,Oracle,Yes,4.51,2026
+300,Manoj Reddy,AIML,79,82,3,Pass,Male,Yes,Placed,Wipro,Yes,5.3,2026
+301,Priya Das,IT,44,71,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+302,Rohit Das,CIVIL,76,100,3,Pass,Female,Yes,Placed,Infosys,Yes,7.22,2026
+303,Varun Patel,DS,42,82,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+304,Pooja Singh,CIVIL,39,63,3,Fail,Female,No,Not Placed,Not Placed,No,0.0,N/A
+305,Pooja Reddy,ECE,99,84,3,Pass,Female,Yes,Placed,Oracle,Yes,9.65,2026
+306,Kiran Singh,AIML,76,98,3,Pass,Female,Yes,Placed,TCS,Yes,7.05,2026
+307,Sai Reddy,IT,40,75,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+308,Rohit Gupta,IT,81,83,3,Pass,Female,Yes,Placed,Oracle,Yes,6.05,2026
+309,Teja Kumar,EEE,43,81,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+310,Harsha Varma,DS,67,98,3,Pass,Male,Yes,Placed,Deloitte,Yes,8.97,2026
+311,Swathi Patel,MECH,51,98,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+312,Pooja Gupta,MECH,77,68,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+313,Varun Varma,EEE,37,83,3,Fail,Female,No,Not Placed,Not Placed,No,0.0,N/A
+314,Priya Sharma,EEE,97,72,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+315,Rahul Rao,ECE,72,66,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+316,Anusha Naidu,IT,83,69,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+317,Priya Das,IT,91,62,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+318,Swathi Sharma,CIVIL,71,88,3,Pass,Male,Yes,Placed,Cognizant,Yes,11.69,2026
+319,Divya Sharma,EEE,91,89,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+320,Manoj Gupta,MECH,55,72,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+321,Vijay Kumar,CIVIL,82,95,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+322,Manoj Reddy,DS,45,70,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+323,Rohit Gupta,IT,90,65,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+324,Rohit Naidu,CSE,88,63,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+325,Manoj Naidu,AIML,84,65,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+326,Sneha Kumar,EEE,47,81,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+327,Rahul Kumar,DS,95,68,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+328,Rohit Das,CSE,45,61,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+329,Arjun Rao,MECH,49,78,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+330,Pooja Reddy,CSE,65,86,3,Pass,Female,Yes,Placed,Google,Yes,11.15,2026
+331,Teja Gupta,CSE,100,96,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+332,Pooja Varma,CSE,80,75,3,Pass,Female,Yes,Placed,Amazon,Yes,3.77,2026
+333,Swathi Reddy,CSE,84,90,3,Pass,Male,Yes,Placed,Capgemini,Yes,5.28,2026
+334,Ravi Naidu,ECE,79,75,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+335,Deepika Naidu,IT,40,82,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+336,Varun Rao,CIVIL,96,100,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+337,Anil Singh,CSE,72,72,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+338,Arjun Kumar,EEE,74,92,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+339,Harsha Singh,DS,39,72,3,Fail,Female,No,Not Placed,Not Placed,No,0.0,N/A
+340,Swathi Kumar,EEE,69,67,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+341,Keerthi Varma,CIVIL,84,81,3,Pass,Male,Yes,Placed,Tech Mahindra,Yes,6.31,2026
+342,Manoj Patel,ECE,89,65,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+343,Teja Rao,DS,76,66,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+344,Sai Patel,DS,92,98,3,Pass,Female,Yes,Placed,Tech Mahindra,Yes,6.16,2026
+345,Kiran Naidu,MECH,70,100,3,Pass,Male,Yes,Placed,Amazon,Yes,6.66,2026
+346,Manoj Rao,CSE,53,98,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+347,Kiran Rao,ECE,65,83,3,Pass,Female,Yes,Placed,Deloitte,Yes,3.29,2026
+348,Rahul Singh,EEE,82,88,3,Pass,Male,Yes,Placed,IBM,Yes,6.3,2026
+349,Sai Patel,AIML,49,61,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+350,Divya Gupta,MECH,50,76,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+351,Praveen Singh,AIML,71,91,3,Pass,Male,Yes,Placed,Google,Yes,3.67,2026
+352,Priya Singh,ECE,75,82,3,Pass,Male,Yes,Placed,Cognizant,Yes,11.02,2026
+353,Priya Rao,EEE,100,74,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+354,Arjun Rao,AIML,98,61,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+355,Harsha Das,EEE,94,95,3,Pass,Male,Yes,Placed,Infosys,Yes,3.59,2026
+356,Nikhil Singh,MECH,87,96,3,Pass,Male,Yes,Placed,Capgemini,Yes,8.78,2026
+357,Rohit Singh,EEE,51,95,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+358,Suresh Rao,MECH,99,63,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+359,Manoj Rao,DS,56,70,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+360,Praveen Sharma,EEE,71,65,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+361,Arjun Gupta,DS,51,100,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+362,Teja Gupta,ECE,99,70,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+363,Priya Das,EEE,40,61,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+364,Kiran Das,DS,61,96,3,Pass,Female,Yes,Placed,TCS,Yes,7.48,2026
+365,Varun Gupta,DS,73,90,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+366,Anusha Varma,DS,93,64,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+367,Priya Singh,MECH,96,89,3,Pass,Male,Yes,Placed,Wipro,Yes,5.81,2026
+368,Praveen Naidu,EEE,86,68,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+369,Manoj Gupta,ECE,75,75,3,Pass,Female,Yes,Placed,Tech Mahindra,Yes,5.23,2026
+370,Sita Kumar,DS,84,99,3,Pass,Female,Yes,Placed,Google,Yes,11.12,2026
+371,Sai Das,EEE,59,70,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+372,Manoj Singh,CIVIL,74,91,3,Pass,Male,Yes,Placed,HCL,Yes,7.55,2026
+373,Sneha Sharma,EEE,41,63,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+374,Divya Das,CIVIL,71,94,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+375,Keerthi Rao,DS,81,85,3,Pass,Female,Yes,Placed,TCS,Yes,8.13,2026
+376,Arjun Naidu,DS,44,84,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+377,Suresh Gupta,DS,50,68,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+378,Nikhil Naidu,EEE,81,69,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+379,Teja Gupta,MECH,99,62,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+380,Kiran Rao,EEE,95,93,3,Pass,Female,Yes,Placed,IBM,Yes,4.26,2026
+381,Teja Naidu,IT,85,99,3,Pass,Female,Yes,Placed,IBM,Yes,10.45,2026
+382,Harsha Singh,DS,95,61,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+383,Sai Reddy,MECH,74,100,3,Pass,Male,Yes,Placed,Cognizant,Yes,11.7,2026
+384,Suresh Das,AIML,41,97,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+385,Priya Gupta,MECH,53,75,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+386,Lakshmi Reddy,AIML,37,88,3,Fail,Female,No,Not Placed,Not Placed,No,0.0,N/A
+387,Keerthi Rao,MECH,61,86,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+388,Deepika Kumar,IT,61,95,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+389,Divya Gupta,MECH,75,71,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+390,Harsha Naidu,EEE,68,99,3,Pass,Female,Yes,Placed,Accenture,Yes,5.51,2026
+391,Pooja Sharma,DS,71,73,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+392,Sai Singh,EEE,70,78,3,Pass,Male,Yes,Placed,IBM,Yes,6.42,2026
+393,Nikhil Naidu,IT,72,62,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+394,Praveen Reddy,EEE,91,76,3,Pass,Female,Yes,Placed,Google,Yes,7.85,2026
+395,Harsha Patel,IT,48,99,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+396,Sneha Kumar,AIML,64,63,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+397,Keerthi Naidu,CIVIL,47,68,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+398,Harsha Rao,MECH,95,90,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+399,Pooja Naidu,DS,42,65,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+400,Harsha Kumar,IT,88,71,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+401,Nikhil Singh,IT,72,62,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+402,Pooja Das,ECE,77,78,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+403,Harsha Gupta,CIVIL,52,92,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+404,Vijay Sharma,ECE,77,70,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+405,Varun Patel,IT,36,81,3,Fail,Female,No,Not Placed,Not Placed,No,0.0,N/A
+406,Lakshmi Sharma,IT,86,87,3,Pass,Female,Yes,Placed,Amazon,Yes,3.86,2026
+407,Rahul Singh,EEE,66,60,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+408,Nikhil Sharma,CIVIL,69,81,3,Pass,Female,Yes,Placed,Deloitte,Yes,3.1,2026
+409,Varun Naidu,AIML,42,67,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+410,Pooja Rao,MECH,99,79,3,Pass,Male,Yes,Placed,Cognizant,Yes,6.31,2026
+411,Sneha Sharma,IT,96,69,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+412,Deepika Das,EEE,88,95,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+413,Anusha Sharma,AIML,45,93,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+414,Manoj Naidu,ECE,49,63,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+415,Lakshmi Gupta,IT,56,80,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+416,Sita Sharma,CIVIL,46,92,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+417,Kiran Singh,IT,100,86,3,Pass,Female,Yes,Placed,IBM,Yes,7.16,2026
+418,Pooja Kumar,MECH,67,60,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+419,Lakshmi Reddy,CSE,89,82,3,Pass,Male,Yes,Placed,TCS,Yes,11.41,2026
+420,Anil Singh,CSE,71,86,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+421,Suresh Varma,EEE,83,88,3,Pass,Female,Yes,Placed,Amazon,Yes,11.68,2026
+422,Harsha Rao,EEE,50,71,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+423,Manoj Rao,AIML,35,61,3,Fail,Female,No,Not Placed,Not Placed,No,0.0,N/A
+424,Rohit Gupta,MECH,83,74,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+425,Rohit Naidu,IT,70,72,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+426,Kiran Varma,CSE,65,73,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+427,Sita Das,CSE,92,98,3,Pass,Male,Yes,Placed,TCS,Yes,6.62,2026
+428,Sneha Gupta,AIML,42,68,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+429,Sneha Das,EEE,76,75,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+430,Anusha Gupta,AIML,87,79,3,Pass,Female,Yes,Placed,Deloitte,Yes,10.92,2026
+431,Priya Varma,CIVIL,41,82,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+432,Manoj Naidu,MECH,87,69,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+433,Nikhil Rao,CIVIL,65,74,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+434,Praveen Rao,CIVIL,42,95,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+435,Keerthi Gupta,IT,84,75,3,Pass,Female,Yes,Placed,Amazon,Yes,3.71,2026
+436,Rohit Naidu,ECE,59,63,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+437,Nikhil Das,CSE,44,72,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+438,Divya Sharma,EEE,73,60,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+439,Arjun Reddy,CIVIL,66,98,3,Pass,Male,Yes,Placed,Accenture,Yes,7.97,2026
+440,Suresh Patel,MECH,94,94,3,Pass,Female,Yes,Placed,Capgemini,Yes,7.62,2026
+441,Divya Singh,ECE,95,80,3,Pass,Male,Yes,Placed,HCL,Yes,3.41,2026
+442,Sneha Rao,CSE,68,95,3,Pass,Female,Yes,Placed,Accenture,Yes,5.97,2026
+443,Nikhil Das,AIML,98,95,3,Pass,Female,Yes,Placed,Google,Yes,7.4,2026
+444,Deepika Singh,CIVIL,56,82,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+445,Rahul Gupta,CIVIL,58,94,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+446,Manoj Kumar,ECE,41,60,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+447,Rahul Sharma,ECE,54,60,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+448,Manoj Singh,EEE,42,99,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+449,Anusha Singh,CSE,35,94,3,Fail,Female,No,Not Placed,Not Placed,No,0.0,N/A
+450,Ravi Kumar,DS,71,61,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+451,Priya Reddy,ECE,54,75,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+452,Teja Gupta,DS,80,77,3,Pass,Female,Yes,Placed,HCL,Yes,7.13,2026
+453,Sneha Sharma,DS,45,62,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+454,Nikhil Varma,MECH,95,63,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+455,Praveen Rao,ECE,98,87,3,Pass,Female,Yes,Placed,Google,Yes,11.76,2026
+456,Manoj Kumar,AIML,62,96,3,Pass,Female,Yes,Placed,Infosys,Yes,9.16,2026
+457,Vijay Gupta,CSE,57,80,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+458,Arjun Das,IT,85,64,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+459,Priya Das,AIML,84,94,3,Pass,Female,Yes,Placed,Microsoft,Yes,4.26,2026
+460,Praveen Reddy,EEE,41,66,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+461,Sneha Reddy,EEE,85,80,3,Pass,Male,Yes,Placed,Oracle,Yes,11.93,2026
+462,Divya Sharma,EEE,83,87,3,Pass,Male,Yes,Placed,Amazon,Yes,6.42,2026
+463,Suresh Das,DS,66,64,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+464,Vijay Rao,MECH,54,84,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+465,Swathi Reddy,ECE,35,79,3,Fail,Female,No,Not Placed,Not Placed,No,0.0,N/A
+466,Swathi Patel,ECE,51,65,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+467,Keerthi Singh,MECH,48,61,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+468,Swathi Gupta,ECE,76,84,3,Pass,Male,Yes,Placed,HCL,Yes,10.01,2026
+469,Deepika Gupta,AIML,56,84,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+470,Rahul Patel,DS,69,91,3,Pass,Male,Yes,Placed,HCL,Yes,5.48,2026
+471,Pooja Singh,ECE,81,76,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+472,Divya Das,AIML,93,66,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+473,Pooja Kumar,MECH,77,99,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+474,Sai Singh,EEE,90,98,3,Pass,Male,Yes,Placed,Deloitte,Yes,11.53,2026
+475,Arjun Singh,EEE,57,85,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+476,Pooja Singh,AIML,76,84,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+477,Nikhil Naidu,ECE,60,97,3,Pass,Male,Yes,Placed,IBM,Yes,3.24,2026
+478,Deepika Singh,AIML,91,78,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+479,Keerthi Singh,IT,73,75,3,Pass,Female,Yes,Placed,Microsoft,Yes,6.81,2026
+480,Nikhil Reddy,CIVIL,96,97,3,Pass,Female,Yes,Placed,Google,Yes,9.23,2026
+481,Harsha Kumar,EEE,45,66,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+482,Anusha Naidu,IT,40,96,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+483,Suresh Naidu,MECH,48,60,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+484,Vijay Sharma,AIML,92,83,3,Pass,Female,Yes,Placed,Amazon,Yes,8.3,2026
+485,Manoj Rao,EEE,38,90,3,Fail,Male,No,Not Placed,Not Placed,No,0.0,N/A
+486,Pooja Varma,ECE,49,69,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+487,Pooja Naidu,CIVIL,61,93,3,Pass,Female,Yes,Placed,Infosys,Yes,6.94,2026
+488,Praveen Singh,EEE,43,79,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+489,Praveen Reddy,CSE,78,66,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+490,Deepika Sharma,IT,55,81,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+491,Rohit Sharma,MECH,58,71,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+492,Nikhil Kumar,AIML,92,97,3,Pass,Female,Yes,Placed,Microsoft,Yes,4.93,2026
+493,Vijay Reddy,ECE,58,83,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+494,Arjun Singh,ECE,68,91,3,Pass,Female,Yes,Placed,Deloitte,Yes,6.53,2026
+495,Sita Naidu,EEE,93,99,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+496,Praveen Patel,ECE,52,80,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+497,Sneha Patel,ECE,58,83,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+498,Manoj Varma,MECH,52,96,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+499,Keerthi Rao,CIVIL,57,95,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+500,Divya Patel,IT,58,80,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+501,Teja Kumar,EEE,36,91,3,Fail,Male,No,Not Placed,Not Placed,No,0.0,N/A
+502,Arjun Varma,CIVIL,87,91,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+503,Rohit Singh,IT,45,96,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+504,Suresh Sharma,DS,39,77,3,Fail,Male,No,Not Placed,Not Placed,No,0.0,N/A
+505,Harsha Patel,IT,93,96,3,Pass,Female,Yes,Placed,Infosys,Yes,8.15,2026
+506,Vijay Gupta,EEE,40,88,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+507,Keerthi Reddy,AIML,73,62,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+508,Vijay Naidu,ECE,91,67,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+509,Arjun Das,EEE,89,70,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+510,Arjun Sharma,CSE,79,94,3,Pass,Female,Yes,Placed,Wipro,Yes,5.91,2026
+511,Praveen Patel,DS,69,92,3,Pass,Male,Yes,Placed,Oracle,Yes,10.07,2026
+512,Kiran Patel,IT,51,75,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+513,Praveen Naidu,AIML,85,91,3,Pass,Male,Yes,Placed,Cognizant,Yes,8.65,2026
+514,Nikhil Singh,ECE,46,85,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+515,Praveen Naidu,CIVIL,97,80,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+516,Deepika Reddy,CIVIL,80,64,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+517,Arjun Varma,AIML,98,77,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+518,Sai Gupta,IT,97,81,3,Pass,Male,Yes,Placed,Amazon,Yes,10.06,2026
+519,Rohit Kumar,ECE,55,88,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+520,Ravi Varma,AIML,51,79,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+521,Vijay Reddy,EEE,67,65,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+522,Anusha Rao,CSE,85,100,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+523,Suresh Sharma,MECH,46,66,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+524,Arjun Singh,ECE,51,97,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+525,Manoj Singh,CSE,36,81,3,Fail,Male,No,Not Placed,Not Placed,No,0.0,N/A
+526,Keerthi Rao,CIVIL,44,74,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+527,Anil Reddy,ECE,75,83,3,Pass,Female,Yes,Placed,Oracle,Yes,10.32,2026
+528,Rahul Rao,ECE,36,99,3,Fail,Male,No,Not Placed,Not Placed,No,0.0,N/A
+529,Rohit Naidu,AIML,54,86,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+530,Arjun Reddy,ECE,52,67,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+531,Swathi Varma,EEE,52,75,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+532,Varun Reddy,AIML,71,61,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+533,Arjun Gupta,AIML,85,78,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+534,Sneha Singh,MECH,49,75,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+535,Varun Das,ECE,36,83,3,Fail,Female,No,Not Placed,Not Placed,No,0.0,N/A
+536,Rahul Varma,MECH,81,94,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+537,Suresh Reddy,CSE,43,60,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+538,Arjun Kumar,CSE,85,92,3,Pass,Female,Yes,Placed,IBM,Yes,9.9,2026
+539,Keerthi Varma,ECE,54,77,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+540,Pooja Reddy,AIML,54,94,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+541,Nikhil Das,ECE,74,87,3,Pass,Male,Yes,Placed,Infosys,Yes,11.32,2026
+542,Sita Singh,CSE,74,71,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+543,Ravi Rao,CSE,55,91,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+544,Manoj Gupta,DS,56,83,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+545,Deepika Patel,ECE,38,81,3,Fail,Female,No,Not Placed,Not Placed,No,0.0,N/A
+546,Vijay Gupta,ECE,68,96,3,Pass,Male,Yes,Placed,IBM,Yes,6.24,2026
+547,Divya Das,IT,82,70,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+548,Suresh Reddy,ECE,64,92,3,Pass,Male,Yes,Placed,Google,Yes,3.11,2026
+549,Kiran Singh,EEE,84,69,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+550,Kiran Gupta,MECH,63,80,3,Pass,Male,Yes,Placed,Microsoft,Yes,5.88,2026
+551,Anil Das,EEE,50,92,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+552,Priya Sharma,CSE,86,64,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+553,Pooja Patel,EEE,46,95,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+554,Ravi Naidu,AIML,72,96,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+555,Sneha Singh,EEE,98,72,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+556,Rahul Kumar,MECH,38,74,3,Fail,Female,No,Not Placed,Not Placed,No,0.0,N/A
+557,Varun Kumar,EEE,35,84,3,Fail,Female,No,Not Placed,Not Placed,No,0.0,N/A
+558,Sita Sharma,AIML,88,91,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+559,Rahul Patel,ECE,40,74,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+560,Praveen Naidu,CIVIL,45,97,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+561,Manoj Rao,MECH,44,97,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+562,Keerthi Rao,AIML,72,76,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+563,Nikhil Naidu,EEE,92,77,3,Pass,Male,Yes,Placed,Accenture,Yes,4.23,2026
+564,Suresh Das,ECE,54,66,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+565,Rohit Singh,EEE,87,67,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+566,Suresh Sharma,CIVIL,74,89,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+567,Anil Rao,DS,40,73,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+568,Rahul Reddy,AIML,80,85,3,Pass,Male,Yes,Placed,Cognizant,Yes,10.38,2026
+569,Priya Kumar,MECH,92,95,3,Pass,Male,Yes,Placed,Infosys,Yes,10.24,2026
+570,Rahul Reddy,CSE,42,74,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+571,Arjun Varma,EEE,45,97,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+572,Anil Kumar,ECE,60,88,3,Pass,Male,Yes,Placed,Google,Yes,10.46,2026
+573,Sai Reddy,CSE,94,63,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+574,Lakshmi Varma,MECH,98,61,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+575,Anusha Varma,IT,80,73,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+576,Vijay Patel,CIVIL,54,62,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+577,Varun Patel,CIVIL,87,95,3,Pass,Female,Yes,Placed,Cognizant,Yes,6.45,2026
+578,Keerthi Sharma,AIML,37,84,3,Fail,Female,No,Not Placed,Not Placed,No,0.0,N/A
+579,Divya Gupta,CIVIL,79,96,3,Pass,Female,Yes,Placed,Wipro,Yes,3.23,2026
+580,Teja Sharma,CSE,70,63,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+581,Manoj Naidu,AIML,55,66,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+582,Anusha Sharma,DS,42,74,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+583,Swathi Rao,IT,65,97,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+584,Praveen Naidu,CSE,80,96,3,Pass,Male,Yes,Placed,Accenture,Yes,10.53,2026
+585,Divya Gupta,DS,57,91,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+586,Anil Kumar,AIML,63,61,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+587,Ravi Naidu,AIML,51,81,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+588,Sai Kumar,CSE,53,97,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+589,Suresh Reddy,EEE,44,83,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+590,Lakshmi Reddy,EEE,73,80,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+591,Deepika Varma,CIVIL,75,71,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+592,Sneha Das,IT,83,79,3,Pass,Female,Yes,Placed,Microsoft,Yes,3.02,2026
+593,Praveen Das,MECH,39,71,3,Fail,Female,No,Not Placed,Not Placed,No,0.0,N/A
+594,Teja Sharma,ECE,98,69,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+595,Deepika Reddy,AIML,79,80,3,Pass,Male,Yes,Placed,Infosys,Yes,10.39,2026
+596,Anusha Naidu,CIVIL,36,76,3,Fail,Male,No,Not Placed,Not Placed,No,0.0,N/A
+597,Sneha Reddy,EEE,67,66,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+598,Kiran Varma,CIVIL,88,70,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+599,Divya Varma,EEE,83,66,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+600,Lakshmi Sharma,IT,92,64,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+601,Pooja Kumar,EEE,68,66,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+602,Sai Rao,MECH,55,64,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+603,Sai Das,CIVIL,38,87,3,Fail,Male,No,Not Placed,Not Placed,No,0.0,N/A
+604,Teja Varma,IT,41,66,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+605,Arjun Sharma,MECH,68,78,3,Pass,Female,Yes,Placed,TCS,Yes,6.54,2026
+606,Harsha Singh,IT,41,83,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+607,Keerthi Reddy,DS,96,72,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+608,Ravi Sharma,IT,72,65,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+609,Sita Patel,MECH,95,91,3,Pass,Female,Yes,Placed,IBM,Yes,6.49,2026
+610,Swathi Varma,EEE,58,88,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+611,Vijay Singh,CIVIL,68,74,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+612,Lakshmi Kumar,IT,47,65,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+613,Harsha Varma,AIML,42,84,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+614,Harsha Singh,AIML,95,79,3,Pass,Male,Yes,Placed,Google,Yes,9.43,2026
+615,Manoj Das,IT,50,88,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+616,Priya Sharma,AIML,51,62,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+617,Anil Varma,AIML,53,98,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+618,Sai Reddy,ECE,84,95,3,Pass,Female,Yes,Placed,Google,Yes,5.49,2026
+619,Rohit Kumar,MECH,49,86,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+620,Rahul Das,ECE,48,96,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+621,Pooja Gupta,EEE,87,76,3,Pass,Female,Yes,Placed,Deloitte,Yes,8.48,2026
+622,Kiran Rao,DS,86,69,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+623,Kiran Varma,EEE,65,63,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+624,Vijay Naidu,CSE,78,79,3,Pass,Female,Yes,Placed,Tech Mahindra,Yes,10.72,2026
+625,Anusha Reddy,AIML,52,79,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+626,Suresh Naidu,DS,88,98,3,Pass,Male,Yes,Placed,Accenture,Yes,11.22,2026
+627,Keerthi Singh,EEE,42,92,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+628,Anil Patel,MECH,52,93,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+629,Priya Sharma,AIML,42,75,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+630,Rohit Kumar,EEE,60,77,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+631,Manoj Varma,ECE,38,75,3,Fail,Female,No,Not Placed,Not Placed,No,0.0,N/A
+632,Divya Das,CIVIL,57,90,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+633,Swathi Rao,DS,46,78,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+634,Nikhil Kumar,IT,62,74,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+635,Anusha Sharma,DS,87,92,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+636,Suresh Kumar,CIVIL,51,71,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+637,Sneha Patel,DS,70,87,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+638,Rohit Patel,AIML,94,79,3,Pass,Female,Yes,Placed,TCS,Yes,7.6,2026
+639,Anusha Naidu,DS,73,66,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+640,Anil Naidu,DS,76,77,3,Pass,Female,Yes,Placed,Amazon,Yes,5.69,2026
+641,Rahul Gupta,AIML,42,98,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+642,Anusha Naidu,IT,38,91,3,Fail,Female,No,Not Placed,Not Placed,No,0.0,N/A
+643,Vijay Varma,MECH,84,62,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+644,Sai Sharma,CIVIL,80,92,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+645,Anusha Gupta,IT,72,66,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+646,Rahul Patel,IT,77,65,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+647,Swathi Sharma,DS,88,81,3,Pass,Female,Yes,Placed,Cognizant,Yes,7.17,2026
+648,Sita Singh,CSE,44,90,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+649,Manoj Reddy,MECH,73,86,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+650,Rahul Rao,AIML,78,86,3,Pass,Female,Yes,Placed,Google,Yes,9.44,2026
+651,Suresh Reddy,CIVIL,77,100,3,Pass,Male,Yes,Placed,TCS,Yes,3.04,2026
+652,Vijay Sharma,IT,55,91,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+653,Rahul Das,MECH,89,85,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+654,Nikhil Kumar,CSE,60,83,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+655,Suresh Gupta,AIML,37,60,3,Fail,Male,No,Not Placed,Not Placed,No,0.0,N/A
+656,Sneha Naidu,DS,51,66,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+657,Manoj Das,DS,56,64,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+658,Pooja Patel,CIVIL,78,87,3,Pass,Male,Yes,Placed,Tech Mahindra,Yes,6.23,2026
+659,Arjun Rao,MECH,37,74,3,Fail,Male,No,Not Placed,Not Placed,No,0.0,N/A
+660,Deepika Rao,AIML,37,97,3,Fail,Male,No,Not Placed,Not Placed,No,0.0,N/A
+661,Sita Naidu,CSE,83,100,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+662,Teja Kumar,CSE,48,61,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+663,Praveen Reddy,MECH,91,84,3,Pass,Male,Yes,Placed,Tech Mahindra,Yes,9.32,2026
+664,Arjun Kumar,DS,88,66,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+665,Teja Das,IT,88,66,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+666,Pooja Reddy,ECE,98,72,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+667,Suresh Patel,AIML,80,86,3,Pass,Female,Yes,Placed,IBM,Yes,7.47,2026
+668,Arjun Singh,EEE,65,60,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+669,Anusha Reddy,ECE,98,69,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+670,Suresh Gupta,ECE,47,76,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+671,Rohit Patel,DS,94,63,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+672,Priya Kumar,DS,81,80,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+673,Sita Kumar,CSE,52,70,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+674,Swathi Singh,DS,46,83,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+675,Priya Reddy,MECH,86,89,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+676,Praveen Singh,MECH,56,67,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+677,Praveen Kumar,IT,48,86,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+678,Lakshmi Singh,IT,83,82,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+679,Deepika Rao,CIVIL,97,67,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+680,Rohit Kumar,ECE,68,80,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+681,Anusha Gupta,AIML,78,93,3,Pass,Male,Yes,Placed,Microsoft,Yes,5.24,2026
+682,Swathi Varma,IT,41,60,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+683,Manoj Singh,CIVIL,56,64,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+684,Sai Sharma,EEE,70,63,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+685,Harsha Varma,MECH,65,65,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+686,Rohit Das,CIVIL,46,91,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+687,Sai Reddy,CIVIL,37,66,3,Fail,Female,No,Not Placed,Not Placed,No,0.0,N/A
+688,Keerthi Kumar,CSE,46,98,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+689,Manoj Gupta,AIML,93,81,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+690,Sneha Singh,EEE,95,83,3,Pass,Female,Yes,Placed,Oracle,Yes,8.93,2026
+691,Ravi Naidu,EEE,72,95,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+692,Kiran Rao,CIVIL,52,86,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+693,Vijay Das,AIML,59,67,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+694,Arjun Singh,AIML,78,66,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+695,Kiran Das,ECE,92,89,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+696,Ravi Gupta,CSE,90,97,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+697,Suresh Rao,IT,51,66,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+698,Anusha Das,EEE,99,84,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+699,Praveen Sharma,DS,85,81,3,Pass,Female,Yes,Placed,Wipro,Yes,4.24,2026
+700,Teja Gupta,DS,75,95,3,Pass,Male,Yes,Placed,Deloitte,Yes,9.43,2026
+701,Anusha Naidu,IT,57,92,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+702,Praveen Reddy,EEE,96,97,3,Pass,Female,Yes,Placed,Google,Yes,7.81,2026
+703,Keerthi Kumar,ECE,38,84,3,Fail,Male,No,Not Placed,Not Placed,No,0.0,N/A
+704,Kiran Kumar,AIML,69,70,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+705,Anusha Patel,IT,42,78,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+706,Suresh Gupta,CSE,80,88,3,Pass,Male,Yes,Placed,Amazon,Yes,9.66,2026
+707,Sneha Gupta,MECH,65,92,3,Pass,Female,Yes,Placed,TCS,Yes,11.34,2026
+708,Nikhil Varma,EEE,41,60,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+709,Arjun Das,CIVIL,63,100,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+710,Harsha Das,AIML,59,78,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+711,Priya Reddy,IT,57,92,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+712,Nikhil Kumar,MECH,70,95,3,Pass,Female,Yes,Placed,Deloitte,Yes,10.61,2026
+713,Ravi Naidu,CIVIL,54,62,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+714,Sai Das,CSE,73,91,3,Pass,Female,Yes,Placed,Microsoft,Yes,5.86,2026
+715,Sneha Rao,ECE,99,70,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+716,Harsha Gupta,MECH,46,82,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+717,Arjun Naidu,EEE,81,78,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+718,Teja Gupta,CIVIL,36,67,3,Fail,Female,No,Not Placed,Not Placed,No,0.0,N/A
+719,Rohit Sharma,AIML,40,80,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+720,Sita Varma,DS,71,61,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+721,Manoj Gupta,CIVIL,97,62,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+722,Varun Sharma,EEE,100,65,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+723,Priya Gupta,CSE,43,73,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+724,Anusha Varma,ECE,61,94,3,Pass,Female,Yes,Placed,Infosys,Yes,9.72,2026
+725,Rahul Kumar,CIVIL,77,62,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+726,Anil Kumar,IT,67,95,3,Pass,Male,Yes,Placed,Accenture,Yes,11.2,2026
+727,Keerthi Varma,CIVIL,86,87,3,Pass,Female,Yes,Placed,Amazon,Yes,4.06,2026
+728,Ravi Das,ECE,40,64,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+729,Manoj Reddy,DS,73,98,3,Pass,Male,Yes,Placed,Tech Mahindra,Yes,6.43,2026
+730,Anusha Kumar,CIVIL,55,94,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+731,Rahul Varma,DS,53,79,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+732,Ravi Gupta,IT,50,62,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+733,Lakshmi Das,MECH,45,79,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+734,Deepika Naidu,AIML,87,92,3,Pass,Male,Yes,Placed,Accenture,Yes,8.55,2026
+735,Vijay Sharma,ECE,58,96,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+736,Suresh Gupta,CIVIL,44,78,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+737,Vijay Reddy,AIML,97,81,3,Pass,Female,Yes,Placed,Amazon,Yes,5.11,2026
+738,Pooja Das,ECE,59,80,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+739,Rohit Naidu,DS,54,96,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+740,Sai Varma,IT,35,80,3,Fail,Male,No,Not Placed,Not Placed,No,0.0,N/A
+741,Sneha Varma,DS,81,68,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+742,Divya Singh,CIVIL,80,79,3,Pass,Female,Yes,Placed,Wipro,Yes,8.81,2026
+743,Anil Patel,IT,60,76,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+744,Ravi Gupta,CSE,86,97,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+745,Harsha Patel,CIVIL,54,83,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+746,Sneha Das,DS,52,89,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+747,Nikhil Naidu,CSE,65,99,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+748,Rahul Singh,IT,57,96,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+749,Deepika Singh,EEE,40,74,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+750,Sneha Reddy,DS,82,74,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+751,Anusha Sharma,EEE,84,90,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+752,Kiran Naidu,ECE,70,76,3,Pass,Male,Yes,Placed,HCL,Yes,6.29,2026
+753,Varun Reddy,DS,83,74,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+754,Swathi Naidu,CIVIL,96,98,3,Pass,Male,Yes,Placed,Wipro,Yes,6.96,2026
+755,Sneha Reddy,DS,62,69,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+756,Priya Naidu,ECE,64,86,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+757,Divya Singh,CIVIL,61,97,3,Pass,Male,Yes,Placed,HCL,Yes,3.2,2026
+758,Kiran Rao,IT,52,100,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+759,Lakshmi Rao,CSE,56,76,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+760,Manoj Varma,CSE,71,65,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+761,Rohit Das,CIVIL,96,70,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+762,Keerthi Das,IT,58,99,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+763,Priya Naidu,CIVIL,43,74,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+764,Nikhil Rao,ECE,37,72,3,Fail,Female,No,Not Placed,Not Placed,No,0.0,N/A
+765,Rahul Das,ECE,57,90,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+766,Harsha Gupta,ECE,46,90,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+767,Teja Gupta,CSE,90,93,3,Pass,Female,Yes,Placed,TCS,Yes,9.28,2026
+768,Keerthi Sharma,CIVIL,83,82,3,Pass,Male,Yes,Placed,Cognizant,Yes,7.29,2026
+769,Sneha Reddy,DS,87,76,3,Pass,Male,Yes,Placed,Microsoft,Yes,10.1,2026
+770,Lakshmi Gupta,ECE,35,84,3,Fail,Male,No,Not Placed,Not Placed,No,0.0,N/A
+771,Praveen Naidu,MECH,81,66,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+772,Keerthi Das,DS,68,94,3,Pass,Female,Yes,Placed,Deloitte,Yes,5.48,2026
+773,Anusha Varma,AIML,87,95,3,Pass,Female,Yes,Placed,IBM,Yes,7.99,2026
+774,Vijay Patel,EEE,85,68,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+775,Deepika Sharma,CIVIL,55,66,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+776,Manoj Varma,EEE,41,70,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+777,Varun Kumar,ECE,53,90,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+778,Anil Reddy,DS,63,83,3,Pass,Male,Yes,Placed,Microsoft,Yes,6.46,2026
+779,Nikhil Das,DS,42,71,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+780,Rohit Kumar,AIML,71,72,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+781,Teja Gupta,AIML,56,62,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+782,Sneha Kumar,IT,46,77,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+783,Swathi Varma,MECH,60,93,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+784,Anil Reddy,DS,79,82,3,Pass,Female,Yes,Placed,Accenture,Yes,7.09,2026
+785,Nikhil Das,CSE,68,71,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+786,Manoj Reddy,ECE,99,78,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+787,Manoj Patel,DS,91,84,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+788,Suresh Naidu,CIVIL,93,97,3,Pass,Male,Yes,Placed,Cognizant,Yes,3.61,2026
+789,Varun Sharma,AIML,75,86,3,Pass,Female,Yes,Placed,TCS,Yes,9.31,2026
+790,Vijay Sharma,DS,46,85,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+791,Anil Gupta,IT,95,80,3,Pass,Female,Yes,Placed,Deloitte,Yes,5.42,2026
+792,Deepika Sharma,CIVIL,60,75,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+793,Arjun Sharma,AIML,66,99,3,Pass,Female,Yes,Placed,Infosys,Yes,4.08,2026
+794,Anil Singh,CSE,40,90,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+795,Teja Naidu,CIVIL,70,91,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+796,Manoj Patel,MECH,63,96,3,Pass,Male,Yes,Placed,Oracle,Yes,6.81,2026
+797,Harsha Kumar,EEE,85,71,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+798,Sita Gupta,CIVIL,75,60,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+799,Anusha Sharma,MECH,47,80,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+800,Teja Patel,IT,68,75,3,Pass,Female,Yes,Placed,Deloitte,Yes,6.09,2026
+801,Priya Singh,MECH,61,86,3,Pass,Female,Yes,Placed,HCL,Yes,5.52,2026
+802,Priya Das,IT,64,66,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+803,Sneha Gupta,MECH,83,72,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+804,Deepika Rao,CIVIL,36,71,3,Fail,Female,No,Not Placed,Not Placed,No,0.0,N/A
+805,Divya Rao,EEE,97,79,3,Pass,Female,Yes,Placed,Deloitte,Yes,3.43,2026
+806,Sita Rao,CSE,62,76,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+807,Sita Singh,EEE,68,83,3,Pass,Female,Yes,Placed,Oracle,Yes,5.32,2026
+808,Ravi Varma,ECE,79,98,3,Pass,Male,Yes,Placed,Amazon,Yes,8.84,2026
+809,Priya Patel,EEE,76,92,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+810,Rohit Reddy,MECH,71,89,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+811,Varun Naidu,MECH,86,64,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+812,Priya Naidu,AIML,75,80,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+813,Teja Varma,DS,91,83,3,Pass,Female,Yes,Placed,Wipro,Yes,10.69,2026
+814,Rahul Sharma,DS,45,73,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+815,Nikhil Reddy,ECE,43,90,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+816,Ravi Varma,ECE,48,76,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+817,Anil Varma,DS,64,75,3,Pass,Female,Yes,Placed,Wipro,Yes,4.18,2026
+818,Priya Kumar,CSE,80,80,3,Pass,Female,Yes,Placed,Google,Yes,7.87,2026
+819,Vijay Gupta,CIVIL,52,94,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+820,Lakshmi Das,CIVIL,90,93,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+821,Divya Gupta,AIML,46,88,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+822,Swathi Varma,DS,54,79,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+823,Ravi Gupta,IT,79,78,3,Pass,Female,Yes,Placed,Microsoft,Yes,11.3,2026
+824,Suresh Singh,DS,36,87,3,Fail,Female,No,Not Placed,Not Placed,No,0.0,N/A
+825,Teja Sharma,CSE,82,72,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+826,Harsha Varma,MECH,66,70,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+827,Nikhil Sharma,DS,45,87,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+828,Manoj Das,DS,71,94,3,Pass,Female,Yes,Placed,Google,Yes,3.62,2026
+829,Rahul Patel,ECE,93,99,3,Pass,Female,Yes,Placed,Deloitte,Yes,7.43,2026
+830,Sai Kumar,IT,41,94,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+831,Priya Reddy,DS,69,68,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+832,Deepika Kumar,AIML,46,69,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+833,Divya Sharma,EEE,88,79,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+834,Rohit Kumar,EEE,45,69,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+835,Vijay Varma,ECE,95,71,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+836,Vijay Varma,CSE,50,75,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+837,Suresh Singh,AIML,39,72,3,Fail,Female,No,Not Placed,Not Placed,No,0.0,N/A
+838,Deepika Reddy,AIML,95,84,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+839,Priya Kumar,ECE,67,90,3,Pass,Female,Yes,Placed,TCS,Yes,10.77,2026
+840,Arjun Reddy,AIML,90,80,3,Pass,Male,Yes,Placed,Cognizant,Yes,8.26,2026
+841,Nikhil Sharma,CSE,40,97,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+842,Praveen Das,IT,82,65,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+843,Priya Singh,ECE,78,100,3,Pass,Male,Yes,Placed,Amazon,Yes,4.39,2026
+844,Harsha Reddy,IT,97,74,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+845,Harsha Naidu,CIVIL,59,61,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+846,Swathi Rao,DS,40,91,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+847,Harsha Patel,CIVIL,59,96,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+848,Harsha Naidu,EEE,94,77,3,Pass,Male,Yes,Placed,Wipro,Yes,7.04,2026
+849,Vijay Gupta,EEE,93,60,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+850,Deepika Rao,CSE,81,99,3,Pass,Male,Yes,Placed,Infosys,Yes,8.92,2026
+851,Harsha Varma,AIML,98,95,3,Pass,Male,Yes,Placed,Capgemini,Yes,6.69,2026
+852,Sai Reddy,ECE,43,62,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+853,Priya Kumar,AIML,48,91,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+854,Sita Kumar,MECH,97,93,3,Pass,Female,Yes,Placed,Accenture,Yes,8.45,2026
+855,Anil Kumar,AIML,97,65,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+856,Varun Kumar,EEE,88,83,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+857,Vijay Gupta,CSE,44,79,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+858,Arjun Gupta,ECE,47,74,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+859,Arjun Sharma,AIML,57,95,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+860,Deepika Reddy,EEE,93,87,3,Pass,Male,Yes,Placed,Wipro,Yes,7.95,2026
+861,Manoj Naidu,IT,91,82,3,Pass,Female,Yes,Placed,Capgemini,Yes,10.6,2026
+862,Keerthi Varma,EEE,65,96,3,Pass,Male,Yes,Placed,IBM,Yes,11.34,2026
+863,Vijay Naidu,CIVIL,92,85,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+864,Pooja Das,CSE,52,79,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+865,Pooja Sharma,AIML,75,61,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+866,Harsha Gupta,IT,47,62,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+867,Swathi Rao,IT,68,83,3,Pass,Male,Yes,Placed,Oracle,Yes,5.7,2026
+868,Lakshmi Varma,AIML,44,80,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+869,Priya Singh,ECE,73,62,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+870,Anil Kumar,EEE,79,87,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+871,Sita Sharma,CSE,83,63,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+872,Manoj Kumar,EEE,54,80,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+873,Rahul Kumar,MECH,92,98,3,Pass,Male,Yes,Placed,Cognizant,Yes,10.08,2026
+874,Rahul Rao,EEE,45,90,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+875,Harsha Varma,DS,45,85,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+876,Suresh Rao,IT,96,95,3,Pass,Male,Yes,Placed,Amazon,Yes,8.14,2026
+877,Harsha Das,AIML,66,64,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+878,Suresh Varma,EEE,46,67,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+879,Keerthi Naidu,EEE,59,80,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+880,Teja Kumar,DS,56,82,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+881,Teja Rao,CIVIL,40,74,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+882,Anusha Naidu,IT,45,67,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+883,Sneha Das,IT,71,60,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+884,Praveen Reddy,DS,92,90,3,Pass,Male,Yes,Placed,Microsoft,Yes,7.84,2026
+885,Arjun Gupta,DS,96,99,3,Pass,Male,Yes,Placed,Amazon,Yes,3.17,2026
+886,Lakshmi Gupta,CSE,67,70,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+887,Pooja Sharma,DS,41,89,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+888,Anil Varma,DS,81,66,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+889,Pooja Varma,AIML,83,92,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+890,Divya Das,ECE,58,72,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+891,Harsha Kumar,CSE,66,93,3,Pass,Female,Yes,Placed,HCL,Yes,9.7,2026
+892,Ravi Naidu,EEE,80,100,3,Pass,Female,Yes,Placed,IBM,Yes,5.48,2026
+893,Kiran Patel,MECH,38,95,3,Fail,Female,No,Not Placed,Not Placed,No,0.0,N/A
+894,Sneha Rao,EEE,85,68,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+895,Deepika Varma,AIML,88,75,3,Pass,Male,Yes,Placed,Cognizant,Yes,11.19,2026
+896,Sai Singh,IT,61,68,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+897,Rahul Patel,IT,90,69,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+898,Sai Reddy,ECE,58,80,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+899,Deepika Kumar,EEE,87,86,3,Pass,Female,Yes,Placed,Google,Yes,11.05,2026
+900,Deepika Patel,IT,59,66,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+901,Priya Kumar,DS,64,98,3,Pass,Male,Yes,Placed,TCS,Yes,6.23,2026
+902,Praveen Singh,IT,99,98,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+903,Swathi Rao,MECH,97,90,3,Pass,Male,Yes,Placed,Accenture,Yes,3.29,2026
+904,Suresh Kumar,DS,87,74,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+905,Suresh Sharma,ECE,57,88,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+906,Praveen Naidu,CIVIL,66,87,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+907,Teja Varma,EEE,85,99,3,Pass,Male,Yes,Placed,Tech Mahindra,Yes,7.11,2026
+908,Kiran Sharma,MECH,40,95,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+909,Manoj Kumar,AIML,72,88,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+910,Suresh Patel,CIVIL,56,87,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+911,Teja Kumar,IT,94,88,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+912,Sita Rao,IT,85,86,3,Pass,Female,Yes,Placed,Wipro,Yes,7.08,2026
+913,Praveen Sharma,CIVIL,46,76,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+914,Praveen Rao,ECE,46,67,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+915,Varun Naidu,ECE,84,92,3,Pass,Male,Yes,Placed,HCL,Yes,3.4,2026
+916,Priya Naidu,IT,55,69,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+917,Suresh Kumar,MECH,74,79,3,Pass,Female,Yes,Placed,Wipro,Yes,4.06,2026
+918,Rahul Sharma,CSE,67,60,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+919,Divya Singh,CSE,98,75,3,Pass,Male,Yes,Placed,Tech Mahindra,Yes,7.08,2026
+920,Rohit Reddy,CSE,66,95,3,Pass,Female,Yes,Placed,IBM,Yes,10.38,2026
+921,Arjun Kumar,IT,53,63,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+922,Kiran Rao,CSE,73,81,3,Pass,Male,Yes,Placed,HCL,Yes,11.94,2026
+923,Priya Patel,IT,93,97,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+924,Anil Patel,EEE,82,84,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+925,Harsha Reddy,DS,95,68,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+926,Praveen Patel,EEE,87,93,3,Pass,Male,Yes,Placed,Deloitte,Yes,3.52,2026
+927,Lakshmi Gupta,ECE,96,98,3,Pass,Female,Yes,Placed,Google,Yes,5.85,2026
+928,Manoj Das,EEE,51,99,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+929,Manoj Singh,CIVIL,58,99,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+930,Praveen Patel,AIML,35,67,3,Fail,Male,No,Not Placed,Not Placed,No,0.0,N/A
+931,Rohit Reddy,AIML,88,86,3,Pass,Male,Yes,Placed,IBM,Yes,10.25,2026
+932,Arjun Kumar,AIML,71,76,3,Pass,Male,Yes,Placed,IBM,Yes,7.95,2026
+933,Suresh Kumar,ECE,77,81,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+934,Teja Kumar,IT,59,81,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+935,Anusha Singh,CIVIL,39,68,3,Fail,Female,No,Not Placed,Not Placed,No,0.0,N/A
+936,Rahul Singh,EEE,94,86,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+937,Pooja Das,EEE,37,73,3,Fail,Female,No,Not Placed,Not Placed,No,0.0,N/A
+938,Swathi Reddy,IT,70,61,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+939,Nikhil Gupta,IT,84,71,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+940,Suresh Patel,EEE,39,77,3,Fail,Female,No,Not Placed,Not Placed,No,0.0,N/A
+941,Anil Singh,AIML,82,88,3,Pass,Female,Yes,Placed,Cognizant,Yes,4.58,2026
+942,Swathi Kumar,AIML,46,88,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+943,Divya Gupta,IT,59,81,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+944,Deepika Gupta,DS,76,69,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+945,Manoj Rao,AIML,39,89,3,Fail,Female,No,Not Placed,Not Placed,No,0.0,N/A
+946,Praveen Gupta,ECE,35,79,3,Fail,Male,No,Not Placed,Not Placed,No,0.0,N/A
+947,Anusha Das,ECE,77,89,3,Pass,Male,Yes,Placed,Oracle,Yes,8.93,2026
+948,Pooja Kumar,DS,61,80,3,Pass,Male,Yes,Placed,Cognizant,Yes,7.79,2026
+949,Suresh Singh,ECE,69,69,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+950,Vijay Reddy,CSE,100,66,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+951,Harsha Naidu,EEE,69,69,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+952,Lakshmi Sharma,IT,44,79,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+953,Harsha Singh,CSE,51,61,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+954,Anusha Kumar,ECE,84,63,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+955,Keerthi Varma,IT,92,99,3,Pass,Female,Yes,Placed,Google,Yes,4.78,2026
+956,Suresh Gupta,ECE,94,96,3,Pass,Male,Yes,Placed,Oracle,Yes,11.28,2026
+957,Rohit Reddy,CIVIL,74,89,3,Pass,Female,Yes,Placed,Accenture,Yes,4.29,2026
+958,Teja Patel,EEE,85,71,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+959,Sai Singh,CIVIL,38,64,3,Fail,Female,No,Not Placed,Not Placed,No,0.0,N/A
+960,Sita Naidu,CIVIL,94,70,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+961,Suresh Naidu,IT,100,66,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+962,Praveen Reddy,EEE,44,79,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+963,Nikhil Das,MECH,65,99,3,Pass,Male,Yes,Placed,Tech Mahindra,Yes,6.45,2026
+964,Sai Sharma,MECH,90,96,3,Pass,Female,Yes,Placed,Accenture,Yes,4.56,2026
+965,Anusha Reddy,CIVIL,49,97,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+966,Sai Gupta,ECE,91,71,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+967,Nikhil Reddy,ECE,83,80,3,Pass,Female,Yes,Placed,TCS,Yes,3.81,2026
+968,Rahul Das,CSE,53,69,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+969,Harsha Patel,MECH,92,72,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+970,Anusha Naidu,DS,73,87,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+971,Lakshmi Kumar,MECH,51,78,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+972,Swathi Gupta,CSE,35,95,3,Fail,Female,No,Not Placed,Not Placed,No,0.0,N/A
+973,Sita Patel,CSE,65,87,3,Pass,Female,Yes,Placed,Microsoft,Yes,6.45,2026
+974,Nikhil Varma,AIML,57,90,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+975,Arjun Gupta,MECH,81,86,3,Pass,Male,Yes,Placed,Google,Yes,9.03,2026
+976,Rahul Kumar,ECE,37,69,3,Fail,Female,No,Not Placed,Not Placed,No,0.0,N/A
+977,Anusha Varma,IT,45,68,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+978,Rohit Das,MECH,58,89,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+979,Harsha Singh,MECH,80,74,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+980,Keerthi Das,CSE,98,75,3,Pass,Female,Yes,Placed,IBM,Yes,8.19,2026
+981,Kiran Kumar,CIVIL,82,67,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+982,Praveen Reddy,IT,70,89,3,Pass,Male,Yes,Placed,Deloitte,Yes,3.8,2026
+983,Divya Reddy,DS,41,81,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+984,Divya Singh,CIVIL,77,86,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+985,Pooja Patel,IT,39,98,3,Fail,Female,No,Not Placed,Not Placed,No,0.0,N/A
+986,Deepika Das,DS,42,100,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+987,Lakshmi Rao,CSE,72,99,3,Pass,Male,Yes,Placed,Infosys,Yes,4.14,2026
+988,Anil Patel,DS,51,99,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+989,Vijay Patel,CSE,49,98,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+990,Lakshmi Rao,CIVIL,82,71,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+991,Praveen Sharma,CIVIL,58,93,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+992,Sai Reddy,IT,54,91,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+993,Suresh Varma,AIML,91,100,3,Pass,Male,Yes,Placed,Microsoft,Yes,10.58,2026
+994,Kiran Patel,ECE,41,70,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+995,Nikhil Singh,DS,95,94,3,Pass,Male,Yes,Placed,Microsoft,Yes,6.51,2026
+996,Vijay Rao,MECH,36,78,3,Fail,Female,No,Not Placed,Not Placed,No,0.0,N/A
+997,Nikhil Naidu,CSE,47,94,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+998,Keerthi Das,DS,77,77,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+999,Vijay Das,MECH,94,75,3,Pass,Male,Yes,Placed,Amazon,Yes,9.21,2026
+1000,Priya Naidu,CSE,36,64,3,Fail,Male,No,Not Placed,Not Placed,No,0.0,N/A
+1001,Keerthi Reddy,ECE,92,82,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+1002,Vijay Sharma,CSE,38,99,3,Fail,Male,No,Not Placed,Not Placed,No,0.0,N/A
+1003,Kiran Das,AIML,50,67,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+1004,Teja Rao,MECH,58,67,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+1005,Vijay Patel,CIVIL,44,100,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+1006,Vijay Varma,EEE,67,70,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+1007,Vijay Kumar,MECH,84,81,3,Pass,Male,Yes,Placed,Google,Yes,5.38,2026
+1008,Rohit Reddy,CIVIL,60,99,3,Pass,Female,Yes,Placed,Tech Mahindra,Yes,3.98,2026
+1009,Harsha Varma,AIML,48,88,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+1010,Sita Kumar,ECE,44,96,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+1011,Suresh Singh,CSE,98,69,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+1012,Kiran Varma,DS,54,81,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+1013,Lakshmi Kumar,CIVIL,96,87,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+1014,Suresh Reddy,AIML,35,84,3,Fail,Female,No,Not Placed,Not Placed,No,0.0,N/A
+1015,Sita Das,EEE,77,79,3,Pass,Female,Yes,Placed,Amazon,Yes,3.82,2026
+1016,Harsha Naidu,ECE,93,78,3,Pass,Male,Yes,Placed,TCS,Yes,11.71,2026
+1017,Anusha Sharma,DS,84,66,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+1018,Divya Reddy,CIVIL,59,68,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+1019,Arjun Kumar,AIML,97,84,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+1020,Varun Patel,CIVIL,92,61,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+1021,Sai Kumar,EEE,40,85,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+1022,Arjun Gupta,CIVIL,54,97,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+1023,Anil Kumar,IT,97,61,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+1024,Teja Kumar,AIML,51,60,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+1025,Varun Kumar,DS,47,89,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+1026,Lakshmi Reddy,ECE,49,91,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+1027,Anil Sharma,MECH,78,85,3,Pass,Female,Yes,Placed,Amazon,Yes,8.18,2026
+1028,Rahul Naidu,AIML,40,97,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+1029,Sai Reddy,ECE,70,69,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+1030,Priya Naidu,IT,91,75,3,Pass,Male,Yes,Placed,Oracle,Yes,10.63,2026
+1031,Teja Varma,IT,37,91,3,Fail,Male,No,Not Placed,Not Placed,No,0.0,N/A
+1032,Ravi Kumar,IT,46,97,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+1033,Keerthi Singh,IT,61,69,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+1034,Manoj Singh,MECH,65,71,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+1035,Teja Rao,CIVIL,46,100,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+1036,Swathi Varma,CSE,65,72,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+1037,Manoj Reddy,EEE,99,74,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+1038,Suresh Sharma,DS,41,72,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+1039,Rahul Singh,CIVIL,57,70,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+1040,Kiran Naidu,DS,61,87,3,Pass,Female,Yes,Placed,Oracle,Yes,11.01,2026
+1041,Rohit Kumar,ECE,41,94,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+1042,Priya Kumar,CIVIL,100,67,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+1043,Sneha Singh,EEE,88,72,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+1044,Sneha Reddy,EEE,64,66,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+1045,Deepika Varma,AIML,83,74,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+1046,Divya Das,CIVIL,41,87,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+1047,Arjun Das,CIVIL,57,84,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+1048,Rahul Singh,AIML,80,77,3,Pass,Male,Yes,Placed,TCS,Yes,9.23,2026
+1049,Kiran Patel,IT,49,89,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+1050,Keerthi Rao,EEE,63,78,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+1051,Varun Das,IT,64,65,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+1052,Manoj Singh,AIML,95,89,3,Pass,Female,Yes,Placed,HCL,Yes,9.63,2026
+1053,Sneha Sharma,EEE,90,97,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+1054,Lakshmi Rao,CSE,88,62,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+1055,Divya Gupta,CSE,89,93,3,Pass,Female,Yes,Placed,Oracle,Yes,9.27,2026
+1056,Sita Singh,CIVIL,65,65,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+1057,Praveen Varma,AIML,51,82,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+1058,Sneha Reddy,CSE,96,79,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+1059,Lakshmi Das,CSE,93,89,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+1060,Nikhil Rao,EEE,94,100,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+1061,Anil Varma,EEE,39,78,3,Fail,Female,No,Not Placed,Not Placed,No,0.0,N/A
+1062,Suresh Patel,AIML,45,99,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+1063,Deepika Kumar,EEE,41,67,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+1064,Swathi Singh,CSE,81,83,3,Pass,Male,Yes,Placed,Microsoft,Yes,3.6,2026
+1065,Praveen Sharma,IT,77,75,3,Pass,Male,Yes,Placed,Microsoft,Yes,11.45,2026
+1066,Lakshmi Sharma,AIML,76,82,3,Pass,Female,Yes,Placed,HCL,Yes,5.49,2026
+1067,Anil Naidu,EEE,92,91,3,Pass,Male,Yes,Placed,IBM,Yes,9.1,2026
+1068,Harsha Patel,CIVIL,82,64,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+1069,Rohit Reddy,ECE,85,71,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+1070,Anil Reddy,IT,70,67,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+1071,Divya Rao,AIML,37,78,3,Fail,Female,No,Not Placed,Not Placed,No,0.0,N/A
+1072,Anusha Gupta,IT,95,82,3,Pass,Female,Yes,Placed,Amazon,Yes,3.19,2026
+1073,Arjun Reddy,CSE,64,93,3,Pass,Female,Yes,Placed,Capgemini,Yes,8.9,2026
+1074,Sai Singh,CIVIL,93,79,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+1075,Pooja Rao,DS,64,90,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+1076,Suresh Kumar,IT,80,78,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+1077,Teja Rao,DS,58,71,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+1078,Priya Sharma,ECE,40,80,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+1079,Rohit Patel,EEE,58,73,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+1080,Anusha Naidu,EEE,53,83,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+1081,Harsha Rao,DS,50,61,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+1082,Divya Rao,CIVIL,75,69,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+1083,Deepika Gupta,EEE,72,90,3,Pass,Female,Yes,Not Placed,Not Placed,No,0.0,N/A
+1084,Suresh Das,IT,91,81,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+1085,Kiran Rao,ECE,74,61,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+1086,Teja Sharma,CIVIL,80,65,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+1087,Kiran Das,AIML,63,77,3,Pass,Male,Yes,Placed,IBM,Yes,10.65,2026
+1088,Anusha Reddy,MECH,59,91,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+1089,Teja Das,CSE,81,85,3,Pass,Male,Yes,Not Placed,Not Placed,No,0.0,N/A
+1090,Keerthi Naidu,MECH,82,60,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+1091,Swathi Naidu,DS,92,95,3,Pass,Male,Yes,Placed,Tech Mahindra,Yes,9.67,2026
+1092,Keerthi Singh,DS,55,87,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+1093,Rahul Das,ECE,53,73,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+1094,Divya Gupta,EEE,43,97,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
+1095,Anil Kumar,MECH,69,86,3,Pass,Male,Yes,Placed,Microsoft,Yes,8.11,2026
+1096,Rahul Sharma,IT,83,78,3,Pass,Female,Yes,Placed,Google,Yes,5.72,2026
+1097,Lakshmi Patel,CIVIL,94,74,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+1098,Ravi Rao,DS,73,100,3,Pass,Female,Yes,Placed,Amazon,Yes,11.03,2026
+1099,Keerthi Rao,CIVIL,66,61,3,Pass,Male,No,Not Placed,Not Placed,No,0.0,N/A
+1100,Suresh Patel,CIVIL,43,98,3,Pass,Female,No,Not Placed,Not Placed,No,0.0,N/A
